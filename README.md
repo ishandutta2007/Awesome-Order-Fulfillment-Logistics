@@ -126,6 +126,9 @@ Curated open-source projects for self-hosted logistics, warehouse execution, and
 - **[myWMS](https://www.iml.fraunhofer.de/)** ⚙️  
   Industrial modular open-source warehouse management framework developed by Fraunhofer IML. Provides standardized components and interfaces connecting directly to material flow computers (MFC) and automated automated storage and retrieval systems (ASRS).
 
+- **[kales-trailer-road-regulations](https://github.com/andylua-beep/kales-trailer-road-regulations)** [![GitHub_Stars](https://img.shields.io/github/stars/andylua-beep/kales-trailer-road-regulations?style=social&color=white)](https://github.com/andylua-beep/kales-trailer-road-regulations/stargazers) 🚛  
+  Open-source JSON dataset and static compliance reference summarizing statutory heavy commercial semi-trailer axle loads, bridge formulas, and vehicle dimension caps across 28 global freight markets (EU 96/53/EC, US 23 CFR 658.17, China GB 1589, EAC, ECOWAS/UEMOA, LATAM, EAEU), paired with a free browser-based axle compliance calculator. MIT licensed.
+
 ---
 
 ## 🛠️ Frameworks for Custom Fulfillment Stacks
